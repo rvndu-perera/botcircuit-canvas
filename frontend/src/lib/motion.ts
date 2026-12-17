@@ -22,3 +22,8 @@ export const stagger = (delay = 0.06): Variants => ({
   hidden: {},
   show: { transition: { staggerChildren: delay, delayChildren: 0.15 } },
 })
+
+export const popIn: Variants = {
+  hidden: { opacity: 0, scale: 0.92, y: 10 },
+  show: { opacity: 1, scale: 1, y: 0, transition: { duration: 0.45, ease } },
+}
