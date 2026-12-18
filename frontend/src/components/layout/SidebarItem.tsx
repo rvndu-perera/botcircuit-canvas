@@ -14,7 +14,6 @@ export default function SidebarItem({ label, icon, active, onClick }: Props) {
   return (
     <motion.button
       variants={fadeUp}
-      whileHover={{ x: 4 }}
       whileTap={{ scale: 0.97 }}
       onClick={onClick}
       className={cn(

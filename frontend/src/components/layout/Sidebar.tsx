@@ -14,13 +14,13 @@ export default function Sidebar() {
       variants={slideRight}
       initial="hidden"
       animate="show"
-      className="flex w-52 min-h-0 shrink-0 flex-col rounded-2xl bg-white p-3 shadow-sm sm:w-56 sm:rounded-3xl sm:p-4 xl:w-60"
+      className="flex w-52 min-h-0 shrink-0 flex-col overflow-hidden rounded-2xl bg-white p-3 shadow-sm sm:w-56 sm:rounded-3xl sm:p-4 xl:w-60"
     >
       <motion.nav
         variants={stagger()}
         initial="hidden"
         animate="show"
-        className="min-h-0 flex-1 overflow-y-auto pt-1"
+        className="min-h-0 flex-1 overflow-x-hidden overflow-y-auto pt-1"
       >
         {navItems.map((item) => (
           <SidebarItem
