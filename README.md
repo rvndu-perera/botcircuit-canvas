@@ -8,17 +8,10 @@ flow-node components, canvas controls, and BotCircuit branding.
 > does not include a backend, API, authentication, or data persistence. Some
 > canvas controls are visual prototypes and may not yet perform an action.
 
-## Design and demo
+## Live demo
 
-Replace the placeholder destinations below with the project's Figma file and
-deployed demo URLs.
-
-<a href="https://www.figma.com/" target="_blank" rel="noopener noreferrer">
-  <img alt="Open Figma design" src="https://img.shields.io/badge/Figma-View%20design-8B5CF6?logo=figma&logoColor=white" />
-</a>
-&nbsp;
-<a href="https://example.com/" target="_blank" rel="noopener noreferrer">
-  <img alt="Open live demo" src="https://img.shields.io/badge/Live%20demo-Open%20app-2563EB?logo=googlechrome&logoColor=white" />
+<a href="https://lambent-dieffenbachia-477618.netlify.app/" target="_blank" rel="noopener noreferrer">
+  <img alt="Open BotCircuit live demo" src="https://img.shields.io/badge/Live%20demo-Open%20app-2563EB?logo=netlify&logoColor=white" />
 </a>
 
 ## Application screenshot
