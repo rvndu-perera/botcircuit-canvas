@@ -178,5 +178,21 @@ npm run build
 npm run preview
 ```
 
-Vite writes the generated static site to `frontend/dist/`. Deploy that directory
-to a static hosting provider that supports single-page applications.
+Vite writes the generated static site to `frontend/dist/`. The repository's
+`netlify.toml` configures Netlify to install dependencies from `frontend/`, run
+`npm run build`, and publish `dist/`. It also includes an SPA fallback so
+client-side routes can be refreshed directly.
+
+### Deploying with Netlify
+
+1. Push this repository to a Git provider supported by Netlify.
+2. In Netlify, choose **Add new site → Import an existing project** and select
+   the repository.
+3. Keep the build settings from `netlify.toml`:
+   - **Base directory:** `frontend`
+   - **Build command:** `npm run build`
+   - **Publish directory:** `dist` (relative to the base directory)
+4. Deploy the site. Netlify will run the build again whenever the connected
+   branch receives a new commit.
+
+No environment variables are currently required by the frontend.
